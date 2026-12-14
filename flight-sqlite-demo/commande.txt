@@ -1,0 +1,2 @@
+faniry@faniry-LOQ-15IRX9:~/BD-Web/flight/flight-sqlite-demo-mvc/flight-sqlite-demo$ cd ~/BD-Web/flight/flight-sqlite-demo-mvc/flight-sqlite-demomo
+faniry@faniry-LOQ-15IRX9:~/BD-Web/flight/flight-sqlite-demo-mvc/flight-sqlite-demo$ sudo chown -R faniry:faniry .
