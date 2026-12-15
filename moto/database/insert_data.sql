@@ -1,4 +1,4 @@
--- moto
+
 INSERT INTO moto (id, immatriculation) VALUES (1, '1234 TAB');
 INSERT INTO moto (id, immatriculation) VALUES (2, '5678 TBA');
 INSERT INTO moto (id, immatriculation) VALUES (3, '9012 TBC');
